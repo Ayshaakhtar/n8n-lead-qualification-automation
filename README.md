@@ -54,6 +54,24 @@ Example:
 Budget >= 50,000 → Qualified
 Budget < 50,000 → Follow-up
 
+## Test Scenarios
+
+### 1. Qualified Lead
+- Customer: Rahim Ahmed
+- Budget: 75,000
+- Product: Laptop
+- Expected Status: Qualified
+- Result: Success. Personalized qualification message generated.
+
+### 2. Not Qualified Lead
+- Customer: Afifa Rahman
+- Budget: 30,000
+- Product: Mouse
+- Expected Status: Not Qualified
+- Result: Success. Personalized follow-up message generated.
+
+Both scenarios were tested successfully in n8n.
+
 ## Example
 
 Input:
