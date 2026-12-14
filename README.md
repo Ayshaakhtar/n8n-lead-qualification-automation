@@ -104,3 +104,10 @@ Output:
 <img width="1904" height="214" alt="Execution_result" src="https://github.com/user-attachments/assets/ff7d97c8-d6f7-439e-9aea-a2c22d1d3ead" />
 <img width="1674" height="767" alt="Workflow_overview" src="https://github.com/user-attachments/assets/73667e74-54f1-4f35-b0c4-0f53776cc426" />
 
+## Security Notes
+
+- Credentials and API keys are not included in the workflow export.
+- Configure your own credentials when importing the workflow.
+- Use environment-specific webhook URLs for testing and production.
+- Avoid sharing real customer information in public demonstrations.
+
